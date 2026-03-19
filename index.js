@@ -1,7 +1,19 @@
-let date = new Date();
+// for(let i = 0; i < 5; i++){
+//    console.log("I will appear 3 times")
+// }
 
-console.log(date);
+// let i = 0
 
-let text = (3, 8) ? "true" : "false";
+// while(i < 3){
+//     console.log("3 is a number");
+//     i++
+    
+// }
 
-console.log(text);
+// let i = 0
+
+do{
+    console.log("this is do while loop");
+    i++
+}
+while(i < 4)
